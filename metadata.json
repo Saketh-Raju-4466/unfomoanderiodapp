@@ -1,0 +1,6 @@
+{
+  "name": "UNFOMO",
+  "description": "Your life. Your pace. Your journey. An AI-powered behavioural wellness platform for recognizing, understanding, and overcoming Fear Of Missing Out.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
