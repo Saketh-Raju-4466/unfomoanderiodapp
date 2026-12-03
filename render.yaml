@@ -3,7 +3,7 @@ services:
     name: unfomo
     runtime: node
     plan: free
-    buildCommand: npm install --legacy-peer-deps && npm run build
+    buildCommand: npm install --legacy-peer-deps && npm rebuild better-sqlite3 && npm run build
     startCommand: npm start
     envVars:
       - key: NODE_ENV
@@ -16,3 +16,7 @@ services:
         value: .data/unfomo.db
       - key: AI_DAILY_LIMIT
         value: "40"
+      - key: APP_URL
+        sync: false
+      - key: ALLOWED_ORIGINS
+        sync: false
