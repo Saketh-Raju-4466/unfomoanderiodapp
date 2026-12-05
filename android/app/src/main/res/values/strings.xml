@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">UNFOMO</string>
+    <string name="title_activity_main">UNFOMO</string>
+    <string name="package_name">com.unfomo.app</string>
+    <string name="custom_url_scheme">com.unfomo.app</string>
+</resources>
